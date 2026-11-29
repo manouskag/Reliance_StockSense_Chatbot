@@ -1,0 +1,186 @@
+{
+  "ticker": "RELIANCE.NS",
+  "history_period": "5y",
+  "target": "1 = Next session closing price increases; 0 = Next session closing price does not increase",
+  "rows": 1094,
+  "features": [
+    "return_1d",
+    "return_2d",
+    "return_3d",
+    "return_5d",
+    "return_10d",
+    "return_20d",
+    "sma_5_ratio",
+    "sma_10_ratio",
+    "sma_20_ratio",
+    "sma_50_ratio",
+    "sma_100_ratio",
+    "ema_12_ratio",
+    "ema_26_ratio",
+    "ema_50_ratio",
+    "volatility_5d",
+    "volatility_10d",
+    "volatility_20d",
+    "rsi_7",
+    "rsi_14",
+    "rsi_21",
+    "macd_pct",
+    "macd_signal_pct",
+    "macd_hist_pct",
+    "bb_position",
+    "bb_width",
+    "atr_14_pct",
+    "intraday_range_pct",
+    "candle_body_pct",
+    "close_location",
+    "overnight_gap_pct",
+    "volume_change",
+    "volume_ratio_5d",
+    "volume_ratio_20d",
+    "volume_volatility_20d"
+  ],
+  "data_split": {
+    "method": "chronological_walk_forward",
+    "development_ratio": 0.85,
+    "training_rows": 928,
+    "testing_rows": 165,
+    "purged_boundary_rows": 1,
+    "development_start": "2022-04-22 00:00:00",
+    "development_end": "2026-03-23 00:00:00",
+    "testing_start": "2026-03-25 00:00:00",
+    "testing_end": "2026-11-26 00:00:00"
+  },
+  "cross_validation": {
+    "method": "TimeSeriesSplit",
+    "folds": 4,
+    "gap": 1,
+    "model_selection_metric": "mean_balanced_accuracy"
+  },
+  "selected_model": "RandomForest_Regularized",
+  "validation_models": [
+    {
+      "model": "LogisticRegression_C0.1",
+      "cv_mean_accuracy": 0.4972972972972973,
+      "cv_mean_balanced_accuracy": 0.5009629698584445,
+      "cv_std_balanced_accuracy": 0.032417447928050826,
+      "cv_mean_f1_macro": 0.49374316333726154,
+      "cv_mean_roc_auc": 0.4951229604328587,
+      "cv_folds": 4
+    },
+    {
+      "model": "LogisticRegression_C1.0",
+      "cv_mean_accuracy": 0.49864864864864866,
+      "cv_mean_balanced_accuracy": 0.4990323764759149,
+      "cv_std_balanced_accuracy": 0.04056209244180108,
+      "cv_mean_f1_macro": 0.4969797805638408,
+      "cv_mean_roc_auc": 0.49660960873821325,
+      "cv_folds": 4
+    },
+    {
+      "model": "RandomForest_Shallow",
+      "cv_mean_accuracy": 0.4972972972972973,
+      "cv_mean_balanced_accuracy": 0.49967558197924716,
+      "cv_std_balanced_accuracy": 0.02965357474586017,
+      "cv_mean_f1_macro": 0.49423811356751324,
+      "cv_mean_roc_auc": 0.5130032187901246,
+      "cv_folds": 4
+    },
+    {
+      "model": "RandomForest_Regularized",
+      "cv_mean_accuracy": 0.5216216216216216,
+      "cv_mean_balanced_accuracy": 0.5248332222080891,
+      "cv_std_balanced_accuracy": 0.030119894189494727,
+      "cv_mean_f1_macro": 0.5185307356080526,
+      "cv_mean_roc_auc": 0.5210063655891145,
+      "cv_folds": 4
+    },
+    {
+      "model": "ExtraTrees_Shallow",
+      "cv_mean_accuracy": 0.45675675675675675,
+      "cv_mean_balanced_accuracy": 0.45909935625128645,
+      "cv_std_balanced_accuracy": 0.01562902022635495,
+      "cv_mean_f1_macro": 0.45600734426202894,
+      "cv_mean_roc_auc": 0.4896710130041474,
+      "cv_folds": 4
+    },
+    {
+      "model": "ExtraTrees_Regularized",
+      "cv_mean_accuracy": 0.4810810810810811,
+      "cv_mean_balanced_accuracy": 0.48324863826334735,
+      "cv_std_balanced_accuracy": 0.01373154488503908,
+      "cv_mean_f1_macro": 0.48031867240460613,
+      "cv_mean_roc_auc": 0.5052534685385341,
+      "cv_folds": 4
+    },
+    {
+      "model": "HistGradientBoosting_Conservative",
+      "cv_mean_accuracy": 0.5027027027027027,
+      "cv_mean_balanced_accuracy": 0.5031711387593909,
+      "cv_std_balanced_accuracy": 0.02750729571334568,
+      "cv_mean_f1_macro": 0.500855348125196,
+      "cv_mean_roc_auc": 0.5095330201483156,
+      "cv_folds": 4
+    },
+    {
+      "model": "HistGradientBoosting_Regularized",
+      "cv_mean_accuracy": 0.4905405405405405,
+      "cv_mean_balanced_accuracy": 0.490043497986319,
+      "cv_std_balanced_accuracy": 0.04071465207738562,
+      "cv_mean_f1_macro": 0.48831404518251,
+      "cv_mean_roc_auc": 0.49244743693767895,
+      "cv_folds": 4
+    }
+  ],
+  "test_accuracy": 0.5454545454545454,
+  "test_balanced_accuracy": 0.5477941176470589,
+  "test_precision_macro": 0.5488721804511278,
+  "test_recall_macro": 0.5477941176470589,
+  "test_f1_macro": 0.543778801843318,
+  "test_f1_weighted": 0.5429409300377042,
+  "test_roc_auc": 0.5604411764705882,
+  "test_brier_score": 0.2510645462407396,
+  "test_confusion_matrix": [
+    [
+      40,
+      45
+    ],
+    [
+      30,
+      50
+    ]
+  ],
+  "test_classification_report": {
+    "Price_Not_Increased": {
+      "precision": 0.5714285714285714,
+      "recall": 0.47058823529411764,
+      "f1-score": 0.5161290322580645,
+      "support": 85.0
+    },
+    "Price_Increased": {
+      "precision": 0.5263157894736842,
+      "recall": 0.625,
+      "f1-score": 0.5714285714285714,
+      "support": 80.0
+    },
+    "accuracy": 0.5454545454545454,
+    "macro avg": {
+      "precision": 0.5488721804511278,
+      "recall": 0.5477941176470589,
+      "f1-score": 0.543778801843318,
+      "support": 165.0
+    },
+    "weighted avg": {
+      "precision": 0.5495557074504442,
+      "recall": 0.5454545454545454,
+      "f1-score": 0.5429409300377042,
+      "support": 165.0
+    }
+  },
+  "baseline": {
+    "method": "majority_class",
+    "accuracy": 0.48484848484848486,
+    "balanced_accuracy": 0.5,
+    "f1_macro": 0.32653061224489793
+  },
+  "warning": "Historical backtest metrics do not guarantee future stock market performance. The final test period is a single historical period and should not be treated as proof of profitability."
+}

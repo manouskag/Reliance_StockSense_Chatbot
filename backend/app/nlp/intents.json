@@ -1,0 +1,308 @@
+
+{
+  "stock_price": [
+    "what is reliance stock price",
+    "show current reliance share price",
+    "what is the latest reliance price",
+    "what is the current market price of reliance",
+    "how much is reliance trading at",
+    "tell me reliance closing price",
+    "what is the latest share value",
+    "show me the latest stock quote",
+    "give me reliance stock price today",
+    "what is the current share price of reliance industries",
+    "reliance price today",
+    "latest market price of reliance",
+    "how is reliance stock trading",
+    "show current stock price",
+    "what is the price of reliance shares",
+    "get the latest available reliance price",
+    "what was the last closing price of reliance",
+    "show reliance market data"
+  ],
+
+  "prediction": [
+    "predict reliance stock tomorrow",
+    "will reliance share price go up",
+    "will reliance stock go down tomorrow",
+    "forecast the next trading session",
+    "predict reliance stock direction",
+    "what is the future price of reliance",
+    "will reliance stock increase tomorrow",
+    "will reliance stock decrease tomorrow",
+    "give me a stock market prediction",
+    "predict the next day stock movement",
+    "what is the expected direction of reliance stock",
+    "is reliance expected to be bullish",
+    "is reliance expected to be bearish",
+    "what does the machine learning model predict",
+    "show the next trading day prediction",
+    "can you forecast reliance stock",
+    "predict the future movement of reliance shares",
+    "what is the predicted stock direction",
+    "will reliance share price rise",
+    "will reliance share price fall"
+  ],
+
+  "seven_day_forecast": [
+    "predict reliance stock for the next seven days",
+    "forecast reliance for the next week",
+    "what will reliance stock do over the next seven days",
+    "give me a seven day stock forecast",
+    "predict reliance share price next week",
+    "show the next seven days prediction",
+    "what is the weekly forecast for reliance",
+    "will reliance stock increase next week"
+  ],
+
+  "thirty_day_forecast": [
+    "predict reliance stock for the next thirty days",
+    "forecast reliance for the next month",
+    "give me a monthly stock forecast",
+    "what will reliance stock do over the next thirty days",
+    "predict reliance share price next month",
+    "show the thirty day stock forecast",
+    "what is the expected monthly trend",
+    "will reliance stock increase next month"
+  ],
+
+  "company_info": [
+    "tell me about reliance industries",
+    "what does reliance industries do",
+    "give me company information",
+    "who is reliance industries",
+    "explain reliance industries limited",
+    "what are the businesses of reliance",
+    "tell me about reliance retail",
+    "tell me about reliance jio",
+    "who is the chairman of reliance industries",
+    "what are the main business segments of reliance",
+    "give me the history of reliance industries",
+    "where is reliance industries headquartered",
+    "who founded reliance industries",
+    "what companies are part of reliance",
+    "what are the major subsidiaries of reliance",
+    "explain the business model of reliance",
+    "who are the competitors of reliance industries",
+    "give me an overview of reliance industries"
+  ],
+
+  "company_news": [
+    "show me the latest reliance news",
+    "what are the recent developments in reliance",
+    "give me the latest company news",
+    "show recent reliance industries announcements",
+    "what is happening with reliance industries",
+    "any breaking news about reliance",
+    "show the latest corporate announcements",
+    "what are the latest financial results of reliance",
+    "show reliance quarterly results",
+    "find recent reliance investor updates",
+    "show the latest reliance press releases",
+    "what are the recent business developments",
+    "show reliance stock market news",
+    "are there any new announcements from reliance",
+    "show the latest NSE and BSE filings for reliance",
+    "give me recent news affecting reliance stock"
+  ],
+
+  "historical_data": [
+    "show reliance historical stock data",
+    "show historical share prices",
+    "give me reliance stock price history",
+    "show the past stock performance",
+    "what were the historical prices of reliance",
+    "show reliance closing prices for the last month",
+    "give me the stock data for the last thirty days",
+    "show the previous trading sessions",
+    "display historical reliance market data",
+    "show stock performance over the last week",
+    "give me past reliance share market data",
+    "show the daily stock prices",
+    "what happened to reliance stock over the past month",
+    "compare historical stock prices",
+    "show historical stock volume"
+  ],
+
+  "historical_high": [
+    "what was the highest reliance price last month",
+    "show the maximum stock price in the last thirty days",
+    "what was the highest closing price",
+    "find the highest reliance share price over the last week",
+    "what was the peak price during the last month",
+    "show the maximum price over the last three months",
+    "what is the highest price in historical data",
+    "find the highest traded price in the previous twenty days"
+  ],
+
+  "historical_low": [
+    "what was the lowest reliance price last month",
+    "show the minimum stock price in the last thirty days",
+    "what was the lowest closing price",
+    "find the lowest reliance share price over the last week",
+    "what was the minimum price during the last month",
+    "show the lowest price over the last three months",
+    "what is the lowest price in historical data",
+    "find the lowest traded price in the previous twenty days"
+  ],
+
+  "historical_average": [
+    "what was the average reliance price last month",
+    "calculate the average closing price",
+    "show the mean stock price for the last thirty days",
+    "what was the average share price over the last week",
+    "calculate reliance average price for the previous month",
+    "find the average closing value",
+    "what is the average stock price over the last three months",
+    "show the average historical price"
+  ],
+
+  "price_change": [
+    "how much has reliance stock changed",
+    "calculate the percentage change in reliance stock",
+    "what is the daily return of reliance",
+    "show the weekly stock return",
+    "what is the monthly percentage return",
+    "how much did reliance shares increase",
+    "how much did reliance shares decrease",
+    "calculate the price difference",
+    "show the percentage increase in stock price",
+    "show the percentage decrease in stock price",
+    "compare today's price with yesterday's price",
+    "what is the stock price movement",
+    "calculate reliance stock returns",
+    "how much has the share price moved over the last month"
+  ],
+
+  "technical_explanation": [
+    "explain RSI",
+    "what is the relative strength index",
+    "how does RSI work",
+    "what does an RSI value indicate",
+    "explain MACD",
+    "what is moving average convergence divergence",
+    "how does MACD work",
+    "explain simple moving average",
+    "what is SMA",
+    "what is EMA",
+    "explain exponential moving average",
+    "what is the difference between SMA and EMA",
+    "explain technical indicators",
+    "what is technical analysis",
+    "how do technical indicators help in stock analysis",
+    "what is an overbought condition",
+    "what is an oversold condition",
+    "what is a golden crossover",
+    "what is a death crossover",
+    "explain support and resistance"
+  ],
+
+  "technical_calculation": [
+    "calculate the current RSI of reliance",
+    "show the latest RSI value",
+    "what is the current MACD value",
+    "calculate reliance MACD",
+    "show the 50 day moving average",
+    "show the 200 day moving average",
+    "calculate the latest SMA",
+    "calculate the latest EMA",
+    "is reliance currently overbought",
+    "is reliance currently oversold",
+    "check whether RSI is above 70",
+    "check whether RSI is below 30",
+    "is there a MACD crossover",
+    "show the current technical indicators",
+    "calculate the technical indicator values",
+    "what are the latest technical indicator readings",
+    "check reliance trend using moving averages",
+    "is reliance trading above its 200 day moving average"
+  ],
+
+  "market_concept": [
+    "what is the stock market",
+    "explain the share market",
+    "what does bullish mean",
+    "what does bearish mean",
+    "explain market volatility",
+    "what is market capitalization",
+    "what is a dividend",
+    "what is the PE ratio",
+    "explain earnings per share",
+    "what is a support level",
+    "what is a resistance level",
+    "what is stop loss",
+    "what is risk management in stock trading",
+    "what is NSE",
+    "what is BSE",
+    "what is Nifty 50",
+    "what is Sensex",
+    "explain stock market liquidity",
+    "what is fundamental analysis",
+    "what is the difference between fundamental and technical analysis"
+  ],
+
+  "model_information": [
+    "what is the accuracy of your model",
+    "how accurate is the stock prediction model",
+    "show the model performance",
+    "what is the F1 score",
+    "explain the confusion matrix",
+    "what are the model limitations",
+    "can I trust the prediction",
+    "how reliable are the predictions",
+    "what evaluation metrics are used",
+    "how is the machine learning model evaluated",
+    "does the model guarantee accurate predictions",
+    "what is the precision and recall of the model",
+    "how does the prediction model work",
+    "what are the limitations of stock prediction"
+  ],
+
+  "help": [
+    "what can you do",
+    "help me",
+    "show chatbot features",
+    "what questions can I ask",
+    "how can you help me",
+    "explain your capabilities",
+    "what services do you provide",
+    "how do I use this chatbot",
+    "show me the available features",
+    "what can I ask about reliance",
+    "give me examples of questions",
+    "how does this chatbot work",
+    "what information can you provide",
+    "show me how to use the chatbot"
+  ],
+
+  "greeting": [
+    "hi",
+    "hello",
+    "hey",
+    "good morning",
+    "good afternoon",
+    "good evening",
+    "hello chatbot",
+    "hi there",
+    "hey there"
+  ],
+
+  "thanks": [
+    "thank you",
+    "thanks",
+    "thanks a lot",
+    "that was helpful",
+    "great answer",
+    "I appreciate your help",
+    "thank you for explaining"
+  ],
+
+  "goodbye": [
+    "bye",
+    "goodbye",
+    "see you later",
+    "talk to you later",
+    "have a nice day",
+    "see you"
+  ]
+}
