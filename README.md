@@ -83,7 +83,6 @@ Start the API:
 uvicorn app.main:app --reload --host 127.0.0.1 --port 8000
 ```
 
-API documentation: http://127.0.0.1:8000/docs
 
 ## 4. Frontend setup (PowerShell)
 
@@ -96,7 +95,6 @@ Copy-Item .env.example .env
 npm run dev
 ```
 
-Open the Vite URL shown in the terminal (normally http://localhost:5173).
 
 ## 5. Firebase setup (optional)
 
